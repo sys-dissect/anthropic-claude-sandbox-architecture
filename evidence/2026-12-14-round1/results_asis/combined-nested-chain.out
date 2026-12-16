@@ -1,0 +1,62 @@
+{
+  "boot_id": "aa6ff32c-261c-49ed-872a-5a8e3448df53",
+  "wait_status": 0,
+  "stages": [
+    {
+      "stage": "S0_START",
+      "pid": 464,
+      "ns_before": {
+        "mnt": "mnt:[4026531832]",
+        "uts": "uts:[4026531838]",
+        "ipc": "ipc:[4026531839]",
+        "net": "net:[4026531833]"
+      }
+    },
+    {
+      "stage": "S1_UNSHARE",
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "ns_after": {
+        "mnt": "mnt:[4026532230]",
+        "uts": "uts:[4026532231]",
+        "ipc": "ipc:[4026532232]",
+        "net": "net:[4026532233]"
+      }
+    },
+    {
+      "stage": "S2_MOUNT",
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK"
+    },
+    {
+      "stage": "S3_CHROOT",
+      "ls": [
+        "tmp"
+      ]
+    },
+    {
+      "stage": "S4_SETUID",
+      "uid": 65534,
+      "euid": 65534,
+      "gid": 65534,
+      "re_escalate": "PermissionError(1)"
+    },
+    {
+      "stage": "S5_SECCOMP",
+      "nnp_rc": 0,
+      "nnp_errno": 0,
+      "sc_rc": 0,
+      "sc_errno": 0,
+      "sc_errname": "OK"
+    },
+    {
+      "stage": "S6_VERIFY",
+      "filtered_getpid_rc": -1,
+      "filtered_getpid_errno": 99,
+      "filtered_getpid_errname": "EADDRNOTAVAIL",
+      "escape_passwd": "FileNotFoundError(2)"
+    }
+  ]
+}

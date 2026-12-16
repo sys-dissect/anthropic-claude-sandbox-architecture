@@ -1,0 +1,52 @@
+{
+ "mode": "report",
+ "logger_pid": 393,
+ "logger_alive_now": false,
+ "logger_boot_id": "1c128a25-7548-4d34-986d-dfcdc2b2939f",
+ "this_boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "samples": 122,
+ "first_wall": 1797232825.7164268,
+ "last_wall": 1797232946.754774,
+ "log_span_wall_s": 121.038,
+ "seconds_since_last_sample": 3003.452,
+ "max_gap_s": {
+  "wall": 1.0017,
+  "monotonic": 1.0017,
+  "boottime": 1.0017
+ },
+ "gaps_over_1.5s": 0,
+ "top5_gaps": [
+  {
+   "i": 80,
+   "d_wall": 1.0017,
+   "d_mono": 1.0017,
+   "d_boot": 1.0017
+  },
+  {
+   "i": 71,
+   "d_wall": 1.0007,
+   "d_mono": 1.0007,
+   "d_boot": 1.0007
+  },
+  {
+   "i": 104,
+   "d_wall": 1.0006,
+   "d_mono": 1.0006,
+   "d_boot": 1.0006
+  },
+  {
+   "i": 6,
+   "d_wall": 1.0005,
+   "d_mono": 1.0005,
+   "d_boot": 1.0005
+  },
+  {
+   "i": 39,
+   "d_wall": 1.0005,
+   "d_mono": 1.0005,
+   "d_boot": 1.0005
+  }
+ ],
+ "boottime_minus_monotonic_drift_first_to_last_s": 3e-06,
+ "wall_minus_monotonic_drift_first_to_last_s": -1e-06
+}

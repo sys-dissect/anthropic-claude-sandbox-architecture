@@ -1,0 +1,691 @@
+{
+ "ts_utc": "2026-12-14T08:12:01Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "dev_toplevel": [
+  {
+   "name": "btrfs-control",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:234"
+  },
+  {
+   "name": "console",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "5:1"
+  },
+  {
+   "name": "cpu",
+   "type": "d",
+   "mode": "0o755"
+  },
+  {
+   "name": "cpu_dma_latency",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:259"
+  },
+  {
+   "name": "fd",
+   "type": "l",
+   "mode": "0o777",
+   "target": "/proc/self/fd"
+  },
+  {
+   "name": "full",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "1:7"
+  },
+  {
+   "name": "fuse",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:229"
+  },
+  {
+   "name": "hwrng",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:183"
+  },
+  {
+   "name": "kmsg",
+   "type": "c",
+   "mode": "0o644",
+   "rdev": "1:11"
+  },
+  {
+   "name": "loop-control",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:237"
+  },
+  {
+   "name": "loop0",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:0"
+  },
+  {
+   "name": "loop1",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:1"
+  },
+  {
+   "name": "loop2",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:2"
+  },
+  {
+   "name": "loop3",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:3"
+  },
+  {
+   "name": "loop4",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:4"
+  },
+  {
+   "name": "loop5",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:5"
+  },
+  {
+   "name": "loop6",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:6"
+  },
+  {
+   "name": "loop7",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "7:7"
+  },
+  {
+   "name": "net",
+   "type": "d",
+   "mode": "0o755"
+  },
+  {
+   "name": "null",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "1:3"
+  },
+  {
+   "name": "ptmx",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "5:2"
+  },
+  {
+   "name": "pts",
+   "type": "d",
+   "mode": "0o755"
+  },
+  {
+   "name": "random",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "1:8"
+  },
+  {
+   "name": "rclone-attach",
+   "type": "d",
+   "mode": "0o700"
+  },
+  {
+   "name": "shm",
+   "type": "d",
+   "mode": "0o1777"
+  },
+  {
+   "name": "stderr",
+   "type": "l",
+   "mode": "0o777",
+   "target": "/proc/self/fd/2"
+  },
+  {
+   "name": "stdin",
+   "type": "l",
+   "mode": "0o777",
+   "target": "/proc/self/fd/0"
+  },
+  {
+   "name": "stdout",
+   "type": "l",
+   "mode": "0o777",
+   "target": "/proc/self/fd/1"
+  },
+  {
+   "name": "tty",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "5:0"
+  },
+  {
+   "name": "tty0",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:0"
+  },
+  {
+   "name": "tty1",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:1"
+  },
+  {
+   "name": "tty10",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:10"
+  },
+  {
+   "name": "tty11",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:11"
+  },
+  {
+   "name": "tty12",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:12"
+  },
+  {
+   "name": "tty13",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:13"
+  },
+  {
+   "name": "tty14",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:14"
+  },
+  {
+   "name": "tty15",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:15"
+  },
+  {
+   "name": "tty16",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:16"
+  },
+  {
+   "name": "tty17",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:17"
+  },
+  {
+   "name": "tty18",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:18"
+  },
+  {
+   "name": "tty19",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:19"
+  },
+  {
+   "name": "tty2",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:2"
+  },
+  {
+   "name": "tty20",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:20"
+  },
+  {
+   "name": "tty21",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:21"
+  },
+  {
+   "name": "tty22",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:22"
+  },
+  {
+   "name": "tty23",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:23"
+  },
+  {
+   "name": "tty24",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:24"
+  },
+  {
+   "name": "tty25",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:25"
+  },
+  {
+   "name": "tty26",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:26"
+  },
+  {
+   "name": "tty27",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:27"
+  },
+  {
+   "name": "tty28",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:28"
+  },
+  {
+   "name": "tty29",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:29"
+  },
+  {
+   "name": "tty3",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:3"
+  },
+  {
+   "name": "tty30",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:30"
+  },
+  {
+   "name": "tty31",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:31"
+  },
+  {
+   "name": "tty32",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:32"
+  },
+  {
+   "name": "tty33",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:33"
+  },
+  {
+   "name": "tty34",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:34"
+  },
+  {
+   "name": "tty35",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:35"
+  },
+  {
+   "name": "tty36",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:36"
+  },
+  {
+   "name": "tty37",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:37"
+  },
+  {
+   "name": "tty38",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:38"
+  },
+  {
+   "name": "tty39",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:39"
+  },
+  {
+   "name": "tty4",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:4"
+  },
+  {
+   "name": "tty40",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:40"
+  },
+  {
+   "name": "tty41",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:41"
+  },
+  {
+   "name": "tty42",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:42"
+  },
+  {
+   "name": "tty43",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:43"
+  },
+  {
+   "name": "tty44",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:44"
+  },
+  {
+   "name": "tty45",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:45"
+  },
+  {
+   "name": "tty46",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:46"
+  },
+  {
+   "name": "tty47",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:47"
+  },
+  {
+   "name": "tty48",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:48"
+  },
+  {
+   "name": "tty49",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:49"
+  },
+  {
+   "name": "tty5",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:5"
+  },
+  {
+   "name": "tty50",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:50"
+  },
+  {
+   "name": "tty51",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:51"
+  },
+  {
+   "name": "tty52",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:52"
+  },
+  {
+   "name": "tty53",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:53"
+  },
+  {
+   "name": "tty54",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:54"
+  },
+  {
+   "name": "tty55",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:55"
+  },
+  {
+   "name": "tty56",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:56"
+  },
+  {
+   "name": "tty57",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:57"
+  },
+  {
+   "name": "tty58",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:58"
+  },
+  {
+   "name": "tty59",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:59"
+  },
+  {
+   "name": "tty6",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:6"
+  },
+  {
+   "name": "tty60",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:60"
+  },
+  {
+   "name": "tty61",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:61"
+  },
+  {
+   "name": "tty62",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:62"
+  },
+  {
+   "name": "tty63",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:63"
+  },
+  {
+   "name": "tty7",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:7"
+  },
+  {
+   "name": "tty8",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:8"
+  },
+  {
+   "name": "tty9",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:9"
+  },
+  {
+   "name": "ttyS0",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "4:64"
+  },
+  {
+   "name": "urandom",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "1:9"
+  },
+  {
+   "name": "userfaultfd",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:257"
+  },
+  {
+   "name": "vcs",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "7:0"
+  },
+  {
+   "name": "vcs1",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "7:1"
+  },
+  {
+   "name": "vcsa",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "7:128"
+  },
+  {
+   "name": "vcsa1",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "7:129"
+  },
+  {
+   "name": "vcsu",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "7:64"
+  },
+  {
+   "name": "vcsu1",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "7:65"
+  },
+  {
+   "name": "vda",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "254:0"
+  },
+  {
+   "name": "vdb",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "254:16"
+  },
+  {
+   "name": "vdc",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "254:32"
+  },
+  {
+   "name": "vdd",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "254:48"
+  },
+  {
+   "name": "vde",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "254:64"
+  },
+  {
+   "name": "vga_arbiter",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:256"
+  },
+  {
+   "name": "vsock",
+   "type": "c",
+   "mode": "0o600",
+   "rdev": "10:258"
+  },
+  {
+   "name": "zero",
+   "type": "c",
+   "mode": "0o666",
+   "rdev": "1:5"
+  },
+  {
+   "name": "zram0",
+   "type": "b",
+   "mode": "0o600",
+   "rdev": "253:0"
+  }
+ ],
+ "sys_bus_pci_devices": [
+  "0000:00:00.0",
+  "0000:00:01.0",
+  "0000:00:02.0",
+  "0000:00:03.0",
+  "0000:00:04.0",
+  "0000:00:05.0",
+  "0000:00:06.0",
+  "0000:00:07.0",
+  "0000:00:08.0",
+  "0000:00:09.0"
+ ],
+ "sys_bus_virtio_devices__extra": {
+  "virtio0": "virtio:d00000005v00001AF4",
+  "virtio1": "virtio:d00000002v00001AF4",
+  "virtio2": "virtio:d00000002v00001AF4",
+  "virtio3": "virtio:d00000002v00001AF4",
+  "virtio4": "virtio:d00000002v00001AF4",
+  "virtio5": "virtio:d00000002v00001AF4",
+  "virtio6": "virtio:d00000001v00001AF4",
+  "virtio7": "virtio:d00000013v00001AF4",
+  "virtio8": "virtio:d00000004v00001AF4"
+ },
+ "proc_modules_head": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/proc/modules'>"
+}

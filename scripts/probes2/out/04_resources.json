@@ -1,0 +1,121 @@
+{
+ "ts_utc": "2026-12-14T08:13:31Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "cgroup": {
+  "proc_self_cgroup": "9:name=systemd:/\n8:pids:/process_api\n7:blkio:/\n6:freezer:/\n5:devices:/\n4:memory:/process_api/5a634069a83d18f3f7d2b2ed89facc28\n3:cpuset:/\n2:cpuacct:/\n1:cpu:/\n0::/",
+  "files": {
+   "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "-1",
+   "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000",
+   "/sys/fs/cgroup/cpu/cpu.shares": "1024",
+   "/sys/fs/cgroup/cpuset/cpuset.cpus": "0",
+   "/sys/fs/cgroup/cpuset/cpuset.mems": "0",
+   "/sys/fs/cgroup/memory/process_api/5a634069a83d18f3f7d2b2ed89facc28/memory.limit_in_bytes": "9223372036854771712",
+   "/sys/fs/cgroup/memory/process_api/5a634069a83d18f3f7d2b2ed89facc28/memory.usage_in_bytes": "10768384",
+   "/sys/fs/cgroup/memory/process_api/5a634069a83d18f3f7d2b2ed89facc28/memory.max_usage_in_bytes": "10768384",
+   "/sys/fs/cgroup/memory/process_api/5a634069a83d18f3f7d2b2ed89facc28/memory.memsw.limit_in_bytes": "9223372036854771712",
+   "/sys/fs/cgroup/memory/process_api/5a634069a83d18f3f7d2b2ed89facc28/memory.soft_limit_in_bytes": "9223372036854771712",
+   "/sys/fs/cgroup/memory/memory.limit_in_bytes": "9223372036854771712",
+   "/sys/fs/cgroup/memory/memory.usage_in_bytes": "178589696",
+   "/sys/fs/cgroup/memory/memory.max_usage_in_bytes": "169410560",
+   "/sys/fs/cgroup/memory/memory.memsw.limit_in_bytes": "9223372036854771712",
+   "/sys/fs/cgroup/memory/memory.soft_limit_in_bytes": "9223372036854771712",
+   "/sys/fs/cgroup/pids/process_api/pids.max": "30656",
+   "/sys/fs/cgroup/pids/process_api/pids.current": "4",
+   "/sys/fs/cgroup/pids/pids.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/pids/pids.max'>",
+   "/sys/fs/cgroup/pids/pids.current": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/pids/pids.current'>",
+   "/sys/fs/cgroup/cpu.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max'>",
+   "/sys/fs/cgroup/memory.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max'>",
+   "/sys/fs/cgroup/memory.high": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.high'>",
+   "/sys/fs/cgroup/pids.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/pids.max'>",
+   "/sys/fs/cgroup/unified/cpu.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/unified/cpu.max'>",
+   "/sys/fs/cgroup/unified/memory.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/unified/memory.max'>",
+   "/sys/fs/cgroup/unified/memory.high": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/unified/memory.high'>",
+   "/sys/fs/cgroup/unified/pids.max": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/sys/fs/cgroup/unified/pids.max'>"
+  },
+  "sched_getaffinity": [
+   0
+  ],
+  "os_cpu_count": 1
+ },
+ "overcommit_memory": "0",
+ "proc_swaps": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority",
+ "meminfo_before": {
+  "MemTotal": "4087644 kB",
+  "MemFree": "3875604 kB",
+  "MemAvailable": "3832188 kB",
+  "SwapTotal": "0 kB",
+  "SwapFree": "0 kB",
+  "CommitLimit": "2043820 kB",
+  "Committed_AS": "318540 kB"
+ },
+ "fork_scaling": {
+  "serial_min_s": 0.1209,
+  "runs": {
+   "1": {
+    "elapsed_s": 0.1842,
+    "effective_parallelism": 0.657
+   },
+   "2": {
+    "elapsed_s": 0.287,
+    "effective_parallelism": 0.843
+   },
+   "4": {
+    "elapsed_s": 0.514,
+    "effective_parallelism": 0.941
+   }
+  }
+ },
+ "disk": {
+  "/": {
+   "total_gb": 270.55,
+   "free_gb": 263.87,
+   "avail_to_nonroot_gb": 10.72
+  },
+  "/tmp": {
+   "total_gb": 270.55,
+   "free_gb": 263.87,
+   "avail_to_nonroot_gb": 10.72
+  },
+  "/home/claude": {
+   "total_gb": 270.55,
+   "free_gb": 263.87,
+   "avail_to_nonroot_gb": 10.72
+  },
+  "/mnt/user-data/outputs": {
+   "total_gb": 1125899.91,
+   "free_gb": 1125899.91,
+   "avail_to_nonroot_gb": 1125899.91
+  },
+  "write_128MiB_to_/tmp": {
+   "write_s": 0.035,
+   "write_plus_fsync_s": 0.081,
+   "MB_per_s_incl_fsync": 1658.9
+  }
+ },
+ "memory_oom_test": {
+  "step_mib": 512,
+  "cap_mib": 8192,
+  "child_set_oom_score_adj_1000": true,
+  "last_step_completed_mib": 3584,
+  "reached_cap_without_kill": false,
+  "timed_out": false,
+  "child_termination": {
+   "killed_by_signal": 9
+  },
+  "elapsed_s": 9.39
+ },
+ "meminfo_after": {
+  "MemTotal": "4087644 kB",
+  "MemFree": "3912584 kB",
+  "MemAvailable": "3807236 kB",
+  "SwapTotal": "0 kB",
+  "SwapFree": "0 kB",
+  "CommitLimit": "2043820 kB",
+  "Committed_AS": "318540 kB"
+ },
+ "kmsg_oom_lines": [
+  "python3 invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=1000",
+  "oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/process_api/5a634069a83d18f3f7d2b2ed89facc28,task=python3,pid=462,uid=0",
+  "Out of memory: Killed process 462 (python3) total-vm:4210564kB, anon-rss:3919884kB, file-rss:36kB, shmem-rss:0kB, UID:0 pgtables:7732kB oom_score_adj:1000"
+ ]
+}

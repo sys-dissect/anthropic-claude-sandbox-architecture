@@ -1,0 +1,319 @@
+{
+  "boot_id": "aa6ff32c-261c-49ed-872a-5a8e3448df53",
+  "vdso": {
+    "ehdr_addr": "0x7f2cb6d1c000",
+    "sections": {
+      "": {
+        "type": 0,
+        "addr": "0x0",
+        "offset": 0,
+        "size": 0,
+        "entsize": 0
+      },
+      ".hash": {
+        "type": 5,
+        "addr": "0x120",
+        "offset": 288,
+        "size": 76,
+        "entsize": 4
+      },
+      ".gnu.hash": {
+        "type": 1879048182,
+        "addr": "0x170",
+        "offset": 368,
+        "size": 96,
+        "entsize": 0
+      },
+      ".dynsym": {
+        "type": 11,
+        "addr": "0x1d0",
+        "offset": 464,
+        "size": 336,
+        "entsize": 24
+      },
+      ".dynstr": {
+        "type": 3,
+        "addr": "0x320",
+        "offset": 800,
+        "size": 217,
+        "entsize": 0
+      },
+      ".gnu.version": {
+        "type": 1879048191,
+        "addr": "0x3fa",
+        "offset": 1018,
+        "size": 28,
+        "entsize": 2
+      },
+      ".gnu.version_d": {
+        "type": 1879048189,
+        "addr": "0x418",
+        "offset": 1048,
+        "size": 56,
+        "entsize": 0
+      },
+      ".dynamic": {
+        "type": 6,
+        "addr": "0x450",
+        "offset": 1104,
+        "size": 320,
+        "entsize": 16
+      },
+      ".rodata": {
+        "type": 1,
+        "addr": "0x590",
+        "offset": 1424,
+        "size": 40,
+        "entsize": 8
+      },
+      ".note": {
+        "type": 7,
+        "addr": "0x5b8",
+        "offset": 1464,
+        "size": 112,
+        "entsize": 0
+      },
+      ".eh_frame_hdr": {
+        "type": 1,
+        "addr": "0x628",
+        "offset": 1576,
+        "size": 68,
+        "entsize": 0
+      },
+      ".eh_frame": {
+        "type": 1,
+        "addr": "0x670",
+        "offset": 1648,
+        "size": 336,
+        "entsize": 0
+      },
+      ".text": {
+        "type": 1,
+        "addr": "0x7c0",
+        "offset": 1984,
+        "size": 3276,
+        "entsize": 0
+      },
+      ".altinstructions": {
+        "type": 1,
+        "addr": "0x148c",
+        "offset": 5260,
+        "size": 154,
+        "entsize": 0
+      },
+      ".altinstr_replacement": {
+        "type": 1,
+        "addr": "0x1526",
+        "offset": 5414,
+        "size": 44,
+        "entsize": 0
+      },
+      ".comment": {
+        "type": 1,
+        "addr": "0x0",
+        "offset": 5458,
+        "size": 18,
+        "entsize": 1
+      },
+      ".shstrtab": {
+        "type": 3,
+        "addr": "0x0",
+        "offset": 5476,
+        "size": 166,
+        "entsize": 0
+      }
+    },
+    "dynsym_exports": [
+      {
+        "name": "clock_gettime",
+        "bind": 2,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xb30",
+        "size": 888
+      },
+      {
+        "name": "__vdso_gettimeofday",
+        "bind": 1,
+        "type": 2,
+        "shndx": 12,
+        "value": "0x850",
+        "size": 673
+      },
+      {
+        "name": "clock_getres",
+        "bind": 2,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xeb0",
+        "size": 127
+      },
+      {
+        "name": "__vdso_clock_getres",
+        "bind": 1,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xeb0",
+        "size": 127
+      },
+      {
+        "name": "gettimeofday",
+        "bind": 2,
+        "type": 2,
+        "shndx": 12,
+        "value": "0x850",
+        "size": 673
+      },
+      {
+        "name": "__vdso_time",
+        "bind": 1,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xb00",
+        "size": 40
+      },
+      {
+        "name": "__vdso_getrandom",
+        "bind": 1,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xf60",
+        "size": 939
+      },
+      {
+        "name": "time",
+        "bind": 2,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xb00",
+        "size": 40
+      },
+      {
+        "name": "__vdso_clock_gettime",
+        "bind": 1,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xb30",
+        "size": 888
+      },
+      {
+        "name": "LINUX_2.6",
+        "bind": 1,
+        "type": 1,
+        "shndx": 65521,
+        "value": "0x0",
+        "size": 0
+      },
+      {
+        "name": "__vdso_getcpu",
+        "bind": 1,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xf30",
+        "size": 44
+      },
+      {
+        "name": "getcpu",
+        "bind": 2,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xf30",
+        "size": 44
+      },
+      {
+        "name": "getrandom",
+        "bind": 2,
+        "type": 2,
+        "shndx": 12,
+        "value": "0xf60",
+        "size": 939
+      }
+    ],
+    "comment": "GCC: (GNU) 16.2.0"
+  },
+  "native_gcc_and_cpuid": {
+    "gcc_rc": 0,
+    "compile_sec": 0.8173,
+    "exec_50m_sec": 0.0415,
+    "lcg_50m_result": 16790569827754178433,
+    "objdump_sections": [
+      "/tmp/tmpk_ysc501/bench.so:     file format elf64-x86-64",
+      "Sections:",
+      "Idx Name          Size      VMA               LMA               File off  Algn",
+      "0 .note.gnu.property 00000020  00000000000002a8  00000000000002a8  000002a8  2**3",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "1 .note.gnu.build-id 00000024  00000000000002c8  00000000000002c8  000002c8  2**2",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "2 .gnu.hash     00000028  00000000000002f0  00000000000002f0  000002f0  2**3",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "3 .dynsym       000000a8  0000000000000318  0000000000000318  00000318  2**3",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "4 .dynstr       00000069  00000000000003c0  00000000000003c0  000003c0  2**0",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "5 .rela.dyn     000000a8  0000000000000430  0000000000000430  00000430  2**3",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "6 .init         0000001b  0000000000001000  0000000000001000  00001000  2**2",
+      "CONTENTS, ALLOC, LOAD, READONLY, CODE",
+      "7 .plt          00000010  0000000000001020  0000000000001020  00001020  2**4",
+      "CONTENTS, ALLOC, LOAD, READONLY, CODE",
+      "8 .plt.got      00000010  0000000000001030  0000000000001030  00001030  2**4",
+      "CONTENTS, ALLOC, LOAD, READONLY, CODE",
+      "9 .text         0000011e  0000000000001040  0000000000001040  00001040  2**4",
+      "CONTENTS, ALLOC, LOAD, READONLY, CODE",
+      "10 .fini         0000000d  0000000000001160  0000000000001160  00001160  2**2",
+      "CONTENTS, ALLOC, LOAD, READONLY, CODE",
+      "11 .eh_frame_hdr 0000002c  0000000000002000  0000000000002000  00002000  2**2",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "12 .eh_frame     0000008c  0000000000002030  0000000000002030  00002030  2**3",
+      "CONTENTS, ALLOC, LOAD, READONLY, DATA",
+      "13 .init_array   00000008  0000000000003e68  0000000000003e68  00002e68  2**3",
+      "CONTENTS, ALLOC, LOAD, DATA",
+      "14 .fini_array   00000008  0000000000003e70  0000000000003e70  00002e70  2**3",
+      "CONTENTS, ALLOC, LOAD, DATA",
+      "15 .dynamic      00000150  0000000000003e78  0000000000003e78  00002e78  2**3",
+      "CONTENTS, ALLOC, LOAD, DATA",
+      "16 .got          00000020  0000000000003fc8  0000000000003fc8  00002fc8  2**3",
+      "CONTENTS, ALLOC, LOAD, DATA",
+      "17 .got.plt      00000018  0000000000003fe8  0000000000003fe8  00002fe8  2**3",
+      "CONTENTS, ALLOC, LOAD, DATA",
+      "18 .data         00000008  0000000000004000  0000000000004000  00003000  2**3",
+      "CONTENTS, ALLOC, LOAD, DATA",
+      "19 .bss          00000008  0000000000004008  0000000000004008  00003008  2**0",
+      "ALLOC",
+      "20 .comment      0000002d  0000000000000000  0000000000000000  00003008  2**0",
+      "CONTENTS, READONLY"
+    ],
+    "cpuid": {
+      "0x0": {
+        "eax": "0x24",
+        "ebx": "0x756e6547",
+        "ecx": "0x6c65746e",
+        "edx": "0x49656e69"
+      },
+      "0x1": {
+        "eax": "0xa06d1",
+        "ebx": "0x10800",
+        "ecx": "0xfffa3203",
+        "edx": "0xf8bfbff"
+      },
+      "0x7": {
+        "eax": "0x2",
+        "ebx": "0xf1bf2ffb",
+        "ecx": "0x1b415f5e",
+        "edx": "0xbfc14410"
+      },
+      "0x40000000": {
+        "eax": "0x40000001",
+        "ebx": "0x4b4d564b",
+        "ecx": "0x564b4d56",
+        "edx": "0x4d"
+      },
+      "0x40000001": {
+        "eax": "0x1007efb",
+        "ebx": "0x0",
+        "ecx": "0x0",
+        "edx": "0x0"
+      }
+    }
+  }
+}

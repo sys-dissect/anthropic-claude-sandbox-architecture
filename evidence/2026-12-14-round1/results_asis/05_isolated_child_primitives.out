@@ -1,0 +1,63 @@
+{
+  "boot_id": "aa6ff32c-261c-49ed-872a-5a8e3448df53",
+  "single_unshare": {
+    "mnt": {
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "before": "mnt:[4026531832]",
+      "after": "mnt:[4026532230]",
+      "wait_status": 0
+    },
+    "uts": {
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "before": "uts:[4026531838]",
+      "after": "uts:[4026532230]",
+      "wait_status": 0
+    },
+    "ipc": {
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "before": "ipc:[4026531839]",
+      "after": "ipc:[4026532230]",
+      "wait_status": 0
+    },
+    "user": {
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "before": "user:[4026531837]",
+      "after": "user:[4026532231]",
+      "wait_status": 0
+    },
+    "pid": {
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "before": "pid:[4026531836]",
+      "after": "pid:[4026531836]",
+      "wait_status": 0
+    },
+    "net": {
+      "rc": 0,
+      "errno": 0,
+      "errname": "OK",
+      "before": "net:[4026531833]",
+      "after": "net:[4026532230]",
+      "wait_status": 0
+    }
+  },
+  "seccomp_bpf": {
+    "nnp_rc": 0,
+    "seccomp_rc": 0,
+    "seccomp_errno": 0,
+    "seccomp_status": "Seccomp:\t2",
+    "filtered_getpid_rc": -1,
+    "filtered_getpid_errno": 99,
+    "filtered_getpid_errname": "EADDRNOTAVAIL",
+    "wait_status": 0
+  }
+}

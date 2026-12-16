@@ -1,0 +1,690 @@
+{
+ "ts_utc": "2026-12-14T08:12:01Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "mount_table": [
+  {
+   "src": "proc",
+   "mp": "/proc",
+   "fstype": "proc",
+   "opts": "rw,relatime"
+  },
+  {
+   "src": "sysfs",
+   "mp": "/sys",
+   "fstype": "sysfs",
+   "opts": "rw,relatime"
+  },
+  {
+   "src": "devtmpfs",
+   "mp": "/dev",
+   "fstype": "devtmpfs",
+   "opts": "rw,relatime,size=2033428k,nr_inodes=508357,mode=755"
+  },
+  {
+   "src": "tmpfs",
+   "mp": "/dev/shm",
+   "fstype": "tmpfs",
+   "opts": "rw,relatime,size=4087644k"
+  },
+  {
+   "src": "devpts",
+   "mp": "/dev/pts",
+   "fstype": "devpts",
+   "opts": "rw,relatime,mode=600,ptmxmode=000"
+  },
+  {
+   "src": "/dev/vda",
+   "mp": "/",
+   "fstype": "ext4",
+   "opts": "rw,relatime,discard,nobarrier,no_prefetch_block_bitmaps,resv_strict,resuid=65534,resgid=65534"
+  },
+  {
+   "src": "/dev/vdb",
+   "mp": "/opt/rclone",
+   "fstype": "squashfs",
+   "opts": "ro,relatime,errors=continue"
+  },
+  {
+   "src": "/dev/vdc",
+   "mp": "/mnt/skills/public",
+   "fstype": "squashfs",
+   "opts": "ro,relatime,errors=continue"
+  },
+  {
+   "src": "/dev/vdd",
+   "mp": "/mnt/skills/examples",
+   "fstype": "squashfs",
+   "opts": "ro,relatime,errors=continue"
+  },
+  {
+   "src": "model_tools_unavailable",
+   "mp": "/mnt/sandboxing/model_tools_env/v1/python",
+   "fstype": "tmpfs",
+   "opts": "ro,nosuid,nodev,relatime,size=4k,mode=755"
+  },
+  {
+   "src": "devpts",
+   "mp": "/dev/pts",
+   "fstype": "devpts",
+   "opts": "rw,relatime,mode=600,ptmxmode=000"
+  },
+  {
+   "src": "tmpfs",
+   "mp": "/dev/shm",
+   "fstype": "tmpfs",
+   "opts": "rw,relatime,size=4087644k"
+  },
+  {
+   "src": "tmpfs",
+   "mp": "/sys/fs/cgroup",
+   "fstype": "tmpfs",
+   "opts": "rw,relatime,mode=755"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/cpu",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,cpu"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/cpuacct",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,cpuacct"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/cpuset",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,cpuset"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/memory",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,memory"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/devices",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,devices"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/freezer",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,freezer"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/blkio",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,blkio"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/pids",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,pids"
+  },
+  {
+   "src": "cgroup",
+   "mp": "/sys/fs/cgroup/systemd",
+   "fstype": "cgroup",
+   "opts": "rw,relatime,name=systemd"
+  },
+  {
+   "src": "cgroup2",
+   "mp": "/sys/fs/cgroup/unified",
+   "fstype": "cgroup2",
+   "opts": "rw,relatime"
+  },
+  {
+   "src": "tmpfs",
+   "mp": "/run/sandbox-telemetry",
+   "fstype": "tmpfs",
+   "opts": "rw,nosuid,nodev,noexec,relatime,size=1024k,mode=755,uid=64321,gid=64321"
+  },
+  {
+   "src": "rclone-filestore:claude_chat_01SdzYqZejdC3DTr2k4KUrsy:/mnt/user-data/tool_results",
+   "mp": "/mnt/user-data/tool_results",
+   "fstype": "fuse.rclone",
+   "opts": "ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other,max_read=1048576"
+  },
+  {
+   "src": "rclone-filestore:claude_chat_01SdzYqZejdC3DTr2k4KUrsy:/mnt/user-data/outputs",
+   "mp": "/mnt/user-data/outputs",
+   "fstype": "fuse.rclone",
+   "opts": "rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other,max_read=1048576"
+  },
+  {
+   "src": "rclone-filestore:claude_chat_01SdzYqZejdC3DTr2k4KUrsy:/mnt/user-data/uploads",
+   "mp": "/mnt/user-data/uploads",
+   "fstype": "fuse.rclone",
+   "opts": "ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other,max_read=1048576"
+  },
+  {
+   "src": "rclone-filestore:claude_chat_01SdzYqZejdC3DTr2k4KUrsy:/mnt/transcripts",
+   "mp": "/mnt/transcripts",
+   "fstype": "fuse.rclone",
+   "opts": "ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other,max_read=1048576"
+  }
+ ],
+ "fstype_counts": {
+  "proc": 1,
+  "sysfs": 1,
+  "devtmpfs": 1,
+  "tmpfs": 5,
+  "devpts": 2,
+  "ext4": 1,
+  "squashfs": 3,
+  "cgroup": 9,
+  "cgroup2": 1,
+  "fuse.rclone": 4
+ },
+ "detected_fstypes_present": {
+  "overlay": false,
+  "9p": false,
+  "virtiofs": false,
+  "tmpfs": true,
+  "squashfs": true,
+  "ext4": true,
+  "fuse.rclone": true,
+  "cgroup": true,
+  "cgroup2": true,
+  "any_fuse": true
+ },
+ "ls": {
+  "/": [
+   {
+    "name": "bin",
+    "type": "l"
+   },
+   {
+    "name": "bin.usr-is-merged",
+    "type": "d"
+   },
+   {
+    "name": "boot",
+    "type": "d"
+   },
+   {
+    "name": "container_info.json",
+    "type": "f"
+   },
+   {
+    "name": "dev",
+    "type": "d"
+   },
+   {
+    "name": "etc",
+    "type": "d"
+   },
+   {
+    "name": "home",
+    "type": "d"
+   },
+   {
+    "name": "lib",
+    "type": "l"
+   },
+   {
+    "name": "lib.usr-is-merged",
+    "type": "d"
+   },
+   {
+    "name": "lib64",
+    "type": "l"
+   },
+   {
+    "name": "lost+found",
+    "type": "d"
+   },
+   {
+    "name": "media",
+    "type": "d"
+   },
+   {
+    "name": "mnt",
+    "type": "d"
+   },
+   {
+    "name": "old_root",
+    "type": "d"
+   },
+   {
+    "name": "opt",
+    "type": "d"
+   },
+   {
+    "name": "proc",
+    "type": "d"
+   },
+   {
+    "name": "root",
+    "type": "d"
+   },
+   {
+    "name": "run",
+    "type": "d"
+   },
+   {
+    "name": "sbin",
+    "type": "l"
+   },
+   {
+    "name": "sbin.usr-is-merged",
+    "type": "d"
+   },
+   {
+    "name": "srv",
+    "type": "d"
+   },
+   {
+    "name": "sys",
+    "type": "d"
+   },
+   {
+    "name": "tmp",
+    "type": "d"
+   },
+   {
+    "name": "usr",
+    "type": "d"
+   },
+   {
+    "name": "var",
+    "type": "d"
+   }
+  ],
+  "/root": [
+   {
+    "name": ".bashrc",
+    "type": "f"
+   },
+   {
+    "name": ".cache",
+    "type": "d"
+   },
+   {
+    "name": ".config",
+    "type": "d"
+   },
+   {
+    "name": ".lifecycle_marker.json",
+    "type": "f"
+   },
+   {
+    "name": ".local",
+    "type": "d"
+   },
+   {
+    "name": ".profile",
+    "type": "f"
+   },
+   {
+    "name": ".ssh",
+    "type": "d"
+   }
+  ],
+  "/home": [
+   {
+    "name": "claude",
+    "type": "d"
+   }
+  ],
+  "/home/claude": [
+   {
+    "name": ".config",
+    "type": "d"
+   },
+   {
+    "name": ".npmrc",
+    "type": "f"
+   },
+   {
+    "name": "ai-mode-probes",
+    "type": "d"
+   },
+   {
+    "name": "probes2",
+    "type": "d"
+   },
+   {
+    "name": "results_adapted",
+    "type": "d"
+   },
+   {
+    "name": "results_asis",
+    "type": "d"
+   }
+  ],
+  "/workspace": "<does not exist>",
+  "/root/workspace": "<does not exist>",
+  "/mnt": [
+   {
+    "name": "attach",
+    "type": "d"
+   },
+   {
+    "name": "sandboxing",
+    "type": "d"
+   },
+   {
+    "name": "skills",
+    "type": "d"
+   },
+   {
+    "name": "transcripts",
+    "type": "d"
+   },
+   {
+    "name": "user-data",
+    "type": "d"
+   }
+  ],
+  "/mnt/user-data": [
+   {
+    "name": "outputs",
+    "type": "d"
+   },
+   {
+    "name": "tool_results",
+    "type": "d"
+   },
+   {
+    "name": "uploads",
+    "type": "d"
+   }
+  ]
+ },
+ "statvfs_per_mountpoint": {
+  "/proc": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/dev": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 508357,
+   "bfree": 508357,
+   "bavail": 508357,
+   "files": 508357,
+   "ffree": 508242,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/dev/shm": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 1021911,
+   "bfree": 1021909,
+   "bavail": 1021909,
+   "files": 510955,
+   "ffree": 510926,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/dev/pts": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 66053021,
+   "bfree": 64421076,
+   "bavail": 2617238,
+   "files": 16777216,
+   "ffree": 16599404,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/opt/rclone": {
+   "bsize": 131072,
+   "frsize": 131072,
+   "blocks": 79,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 2,
+   "ffree": 0,
+   "namemax": 256,
+   "flag": 4097
+  },
+  "/mnt/skills/public": {
+   "bsize": 131072,
+   "frsize": 131072,
+   "blocks": 7,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 245,
+   "ffree": 0,
+   "namemax": 256,
+   "flag": 4097
+  },
+  "/mnt/skills/examples": {
+   "bsize": 131072,
+   "frsize": 131072,
+   "blocks": 69,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 563,
+   "ffree": 0,
+   "namemax": 256,
+   "flag": 4097
+  },
+  "/mnt/sandboxing/model_tools_env/v1/python": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 1,
+   "bfree": 1,
+   "bavail": 1,
+   "files": 510955,
+   "ffree": 510954,
+   "namemax": 255,
+   "flag": 4103
+  },
+  "/sys/fs/cgroup": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 510955,
+   "bfree": 510955,
+   "bavail": 510955,
+   "files": 510955,
+   "ffree": 510944,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/cpu": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/cpuacct": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/cpuset": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/memory": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/devices": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/freezer": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/blkio": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/pids": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/systemd": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/sys/fs/cgroup/unified": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 0,
+   "bfree": 0,
+   "bavail": 0,
+   "files": 0,
+   "ffree": 0,
+   "namemax": 255,
+   "flag": 4096
+  },
+  "/run/sandbox-telemetry": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 256,
+   "bfree": 256,
+   "bavail": 256,
+   "files": 510955,
+   "ffree": 510952,
+   "namemax": 255,
+   "flag": 4110
+  },
+  "/mnt/user-data/tool_results": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 274877906944,
+   "bfree": 274877906944,
+   "bavail": 274877906944,
+   "files": 1000000000,
+   "ffree": 1000000000,
+   "namemax": 255,
+   "flag": 4103
+  },
+  "/mnt/user-data/outputs": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 274877906944,
+   "bfree": 274877906944,
+   "bavail": 274877906944,
+   "files": 1000000000,
+   "ffree": 1000000000,
+   "namemax": 255,
+   "flag": 4102
+  },
+  "/mnt/user-data/uploads": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 274877906944,
+   "bfree": 274877906944,
+   "bavail": 274877906944,
+   "files": 1000000000,
+   "ffree": 1000000000,
+   "namemax": 255,
+   "flag": 4103
+  },
+  "/mnt/transcripts": {
+   "bsize": 4096,
+   "frsize": 4096,
+   "blocks": 274877906944,
+   "bfree": 274877906944,
+   "bavail": 274877906944,
+   "files": 1000000000,
+   "ffree": 1000000000,
+   "namemax": 255,
+   "flag": 4103
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-14T04:21:29Z",
+  "boot_id": "aa6ff32c-261c-49ed-872a-5a8e3448df53",
+  "control_plane_sys_modules": {},
+  "proto_descriptor": {
+    "unavailable": "ModuleNotFoundError(\"No module named 'sandbox_interface'\")"
+  },
+  "pid1_native": {
+    "err": "PermissionError(13, 'Permission denied')",
+    "cmdline": "/process_api --firecracker-init --addr 0.0.0.0:2024 --max-ws-buffer-size 32768 --block-local-connections --log-vsock-port 5002 --control-vsock-port 5001 --listen-vsock-port 2024 --tcp-readiness-only"
+  },
+  "entry_ast_inventory": {
+    "unavailable": "/usr/bin/entry does not exist"
+  }
+}

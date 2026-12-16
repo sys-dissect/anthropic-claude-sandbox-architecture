@@ -1,0 +1,203 @@
+{
+ "ts_utc": "2026-12-14T08:12:30Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "clocks": {
+  "time.time": 1797235950.1837006,
+  "CLOCK_REALTIME": 1797235950.1837018,
+  "CLOCK_MONOTONIC": 57.797224328,
+  "CLOCK_MONOTONIC_RAW": 57.759990891,
+  "CLOCK_BOOTTIME": 57.797224846
+ },
+ "derived": {
+  "boottime_minus_monotonic_s": 1e-06,
+  "wall_minus_boottime_epoch_est_of_boot": 1797235892.386,
+  "proc_stat_btime": 1797235892,
+  "proc_uptime_s": 57.79,
+  "boottime_minus_proc_uptime_s": 0.007
+ },
+ "markers": {
+  "tmp": {
+   "dir": "/tmp",
+   "path": "/tmp/.lifecycle_marker.json",
+   "fs": {
+    "mountpoint": "/",
+    "fstype": "ext4",
+    "src": "/dev/vda"
+   },
+   "status": "FOUND_FROM_EARLIER_RUN",
+   "previous": {
+    "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+    "written_epoch": 1797235893.434934,
+    "writer_pid": 386
+   },
+   "age_s": 56.7,
+   "same_boot_id": true
+  },
+  "home": {
+   "dir": "/root",
+   "path": "/root/.lifecycle_marker.json",
+   "fs": {
+    "mountpoint": "/",
+    "fstype": "ext4",
+    "src": "/dev/vda"
+   },
+   "status": "FOUND_FROM_EARLIER_RUN",
+   "previous": {
+    "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+    "written_epoch": 1797235893.4352841,
+    "writer_pid": 386
+   },
+   "age_s": 56.7,
+   "same_boot_id": true
+  },
+  "cwd": {
+   "dir": "/home/claude/probes2",
+   "path": "/home/claude/probes2/.lifecycle_marker.json",
+   "fs": {
+    "mountpoint": "/",
+    "fstype": "ext4",
+    "src": "/dev/vda"
+   },
+   "status": "FOUND_FROM_EARLIER_RUN",
+   "previous": {
+    "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+    "written_epoch": 1797235893.4354703,
+    "writer_pid": 386
+   },
+   "age_s": 56.7,
+   "same_boot_id": true
+  },
+  "var_tmp": {
+   "dir": "/var/tmp",
+   "path": "/var/tmp/.lifecycle_marker.json",
+   "fs": {
+    "mountpoint": "/",
+    "fstype": "ext4",
+    "src": "/dev/vda"
+   },
+   "status": "FOUND_FROM_EARLIER_RUN",
+   "previous": {
+    "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+    "written_epoch": 1797235893.4370427,
+    "writer_pid": 386
+   },
+   "age_s": 56.7,
+   "same_boot_id": true
+  },
+  "dev_shm": {
+   "dir": "/dev/shm",
+   "path": "/dev/shm/.lifecycle_marker.json",
+   "fs": {
+    "mountpoint": "/dev/shm",
+    "fstype": "tmpfs",
+    "src": "tmpfs"
+   },
+   "status": "FOUND_FROM_EARLIER_RUN",
+   "previous": {
+    "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+    "written_epoch": 1797235893.4373047,
+    "writer_pid": 386
+   },
+   "age_s": 56.7,
+   "same_boot_id": true
+  }
+ },
+ "toplevel_listing": {
+  "/tmp": [
+   {
+    "name": ".lifecycle_marker.json",
+    "mtime_epoch": 1797235893,
+    "isdir": false
+   }
+  ],
+  "home": [
+   {
+    "name": ".bashrc",
+    "mtime_epoch": 1760095206,
+    "isdir": false
+   },
+   {
+    "name": ".cache",
+    "mtime_epoch": 315619200,
+    "isdir": true
+   },
+   {
+    "name": ".config",
+    "mtime_epoch": 315619200,
+    "isdir": true
+   },
+   {
+    "name": ".lifecycle_marker.json",
+    "mtime_epoch": 1797235893,
+    "isdir": false
+   },
+   {
+    "name": ".local",
+    "mtime_epoch": 315619200,
+    "isdir": true
+   },
+   {
+    "name": ".profile",
+    "mtime_epoch": 1770362351,
+    "isdir": false
+   },
+   {
+    "name": ".ssh",
+    "mtime_epoch": 1796522532,
+    "isdir": true
+   }
+  ],
+  "cwd": [
+   {
+    "name": ".lifecycle_marker.json",
+    "mtime_epoch": 1797235893,
+    "isdir": false
+   },
+   {
+    "name": "01_egress.py",
+    "mtime_epoch": 1797232825,
+    "isdir": false
+   },
+   {
+    "name": "02_seccomp_kill.py",
+    "mtime_epoch": 1797232825,
+    "isdir": false
+   },
+   {
+    "name": "03_lifecycle.py",
+    "mtime_epoch": 1797232825,
+    "isdir": false
+   },
+   {
+    "name": "05_filesystem.py",
+    "mtime_epoch": 1797232825,
+    "isdir": false
+   },
+   {
+    "name": "06_devices.py",
+    "mtime_epoch": 1797232825,
+    "isdir": false
+   },
+   {
+    "name": "07_identity.py",
+    "mtime_epoch": 1797235950,
+    "isdir": false
+   },
+   {
+    "name": "08_freeze.py",
+    "mtime_epoch": 1797232825,
+    "isdir": false
+   },
+   {
+    "name": "__pycache__",
+    "mtime_epoch": 1797232825,
+    "isdir": true
+   },
+   {
+    "name": "out",
+    "mtime_epoch": 1797235923,
+    "isdir": true
+   }
+  ]
+ }
+}

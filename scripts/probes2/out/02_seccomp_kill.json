@@ -1,0 +1,62 @@
+{
+ "ts_utc": "2026-12-14T08:11:33Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "parent_seccomp_before": "Seccomp:\t0",
+ "variants": [
+  {
+   "label": "control: getpid()",
+   "timed_out": false,
+   "survived_call_and_wrote_marker": true,
+   "rc": 379,
+   "errno": 0,
+   "errname": "OK",
+   "exit_code": 0
+  },
+  {
+   "label": "seccomp(0,0,NULL)",
+   "timed_out": false,
+   "survived_call_and_wrote_marker": true,
+   "rc": 0,
+   "errno": 0,
+   "errname": "OK",
+   "exit_code": 0
+  },
+  {
+   "label": "seccomp(1,0,NULL)",
+   "timed_out": false,
+   "survived_call_and_wrote_marker": true,
+   "rc": -1,
+   "errno": 14,
+   "errname": "EFAULT",
+   "exit_code": 0
+  },
+  {
+   "label": "seccomp(2,0,NULL)",
+   "timed_out": false,
+   "survived_call_and_wrote_marker": true,
+   "rc": -1,
+   "errno": 14,
+   "errname": "EFAULT",
+   "exit_code": 0
+  },
+  {
+   "label": "prctl(PR_SET_SECCOMP,2,NULL)",
+   "timed_out": false,
+   "survived_call_and_wrote_marker": true,
+   "rc": -1,
+   "errno": 14,
+   "errname": "EFAULT",
+   "exit_code": 0
+  },
+  {
+   "label": "extra: prctl(PR_SET_SECCOMP,1,NULL)",
+   "timed_out": false,
+   "survived_call_and_wrote_marker": true,
+   "rc": 0,
+   "errno": 0,
+   "errname": "OK",
+   "exit_code": 0
+  }
+ ],
+ "parent_seccomp_after": "Seccomp:\t0"
+}

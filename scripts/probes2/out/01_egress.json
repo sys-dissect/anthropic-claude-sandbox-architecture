@@ -1,0 +1,125 @@
+{
+ "ts_utc": "2026-12-14T08:11:33Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "env_proxy_vars_names_only": {},
+ "resolv_conf": "nameserver 203.0.113.53\nnameserver 10.255.255.53\noptions timeout:2 attempts:3\n",
+ "dns": {
+  "example.com": {
+   "ok": false,
+   "err": "gaierror",
+   "errno": -2,
+   "msg": "[Errno -2] Name or service not known",
+   "ms": 3.01
+  },
+  "pypi.org": {
+   "ok": true,
+   "addrs": [
+    "151.101.0.223",
+    "151.101.128.223",
+    "151.101.192.223",
+    "151.101.64.223"
+   ],
+   "ms": 2.37
+  }
+ },
+ "https_get_example.com": {
+  "ok": false,
+  "err": "gaierror",
+  "errno": -2,
+  "msg": "[Errno -2] Name or service not known",
+  "ms": 17.02
+ },
+ "https_get_pypi.org__extra_control": {
+  "ok": true,
+  "status": 200,
+  "reason": "OK",
+  "ms": 71.08,
+  "server_header": "gunicorn",
+  "x_deny_reason_header": null,
+  "tls": {
+   "version": "TLSv1.3",
+   "cipher": "TLS_AES_256_GCM_SHA384"
+  },
+  "cert_issuer": {
+   "organizationName": "Anthropic",
+   "commonName": "Egress Gateway SDS Issuing CA (production)"
+  }
+ },
+ "tcp_direct_1.1.1.1_443": {
+  "ok": true,
+  "ms": 0.44,
+  "local": [
+   "192.0.2.2",
+   43660
+  ],
+  "peer": [
+   "1.1.1.1",
+   443
+  ],
+  "data_sent": false
+ },
+ "udp_dns_8.8.8.8_53": {
+  "ok": true,
+  "ms": 0.67,
+  "from": [
+   "8.8.8.8",
+   53
+  ],
+  "resp_len": 29,
+  "rcode": 3,
+  "ancount": 0,
+  "resp_hex_head": "123481830001000000000000076578616d706c6503636f6d0000010001"
+ },
+ "net": {
+  "ip_binary": null,
+  "interfaces": {
+   "lo": {
+    "addr": "127.0.0.1",
+    "netmask": "255.0.0.0",
+    "operstate": "unknown",
+    "mtu": "65536",
+    "address": "00:00:00:00:00:00"
+   },
+   "ifb0": {
+    "addr": "<ERR:99>",
+    "netmask": "<ERR:99>",
+    "operstate": "down",
+    "mtu": "1500",
+    "address": "da:38:1f:19:20:c3"
+   },
+   "ifb1": {
+    "addr": "<ERR:99>",
+    "netmask": "<ERR:99>",
+    "operstate": "down",
+    "mtu": "1500",
+    "address": "9a:85:9b:6d:1d:8a"
+   },
+   "eth0": {
+    "addr": "192.0.2.2",
+    "netmask": "255.255.255.0",
+    "operstate": "up",
+    "mtu": "1400",
+    "address": "02:fc:00:00:00:01"
+   }
+  },
+  "routes": [
+   {
+    "iface": "eth0",
+    "dest": "0.0.0.0",
+    "gateway": "192.0.2.1",
+    "flags": "0003",
+    "metric": "0",
+    "mask": "0.0.0.0"
+   },
+   {
+    "iface": "eth0",
+    "dest": "192.0.2.0",
+    "gateway": "0.0.0.0",
+    "flags": "0001",
+    "metric": "0",
+    "mask": "255.255.255.0"
+   }
+  ],
+  "if_inet6": "<ERR:FileNotFoundError:[Errno 2] No such file or directory: '/proc/net/if_inet6'>"
+ }
+}

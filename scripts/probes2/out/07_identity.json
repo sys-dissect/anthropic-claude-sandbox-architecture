@@ -1,0 +1,62 @@
+{
+ "ts_utc": "2026-12-14T08:12:31Z",
+ "boot_id": "949e1b1f-877a-4108-ac3e-3bfd25a36fec",
+ "python": {
+  "version": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "implementation": "CPython",
+  "executable": "/usr/bin/python3"
+ },
+ "pip": {
+  "cli": "pip 24.0 from /usr/lib/python3/dist-packages/pip (python 3.12)",
+  "importlib_metadata_dist_count": 140,
+  "pip_list_freeze_count": 130
+ },
+ "dpkg": {
+  "package_entries_in_status": 868,
+  "status_install_ok_installed": 868
+ },
+ "os_release": {
+  "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+  "ID": "ubuntu",
+  "VERSION_ID": "24.04",
+  "VERSION_CODENAME": "noble"
+ },
+ "toplevel_module_roots_in_fresh_interpreter": 113,
+ "tools": {
+  "gcc": {
+   "path": "/usr/bin/gcc",
+   "version_line": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+  },
+  "node": {
+   "path": "/usr/bin/node",
+   "version_line": "v22.23.5"
+  },
+  "git": {
+   "path": "/usr/local/bin/git",
+   "version_line": "git version 2.43.0"
+  },
+  "curl": {
+   "path": "/usr/bin/curl",
+   "version_line": "curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10"
+  },
+  "npm": {
+   "path": "/usr/bin/npm",
+   "version_line": "10.9.9"
+  },
+  "pip": {
+   "path": "/usr/bin/pip",
+   "version_line": "pip 24.0 from /usr/lib/python3/dist-packages/pip (python 3.12)"
+  }
+ },
+ "reference_from_archive_README_AI_Mode": {
+  "python_pkgs": 168,
+  "preimported_toplevel_modules": 157,
+  "dpkg_entries": 726,
+  "distro": "Debian 12"
+ },
+ "diff_here_minus_reference": {
+  "python_pkgs": -28,
+  "dpkg_entries": 142,
+  "toplevel_modules": -44
+ }
+}

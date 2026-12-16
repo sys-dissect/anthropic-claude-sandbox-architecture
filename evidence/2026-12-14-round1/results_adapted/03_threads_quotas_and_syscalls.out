@@ -1,0 +1,479 @@
+{
+  "timestamp_utc": "2026-12-14T04:21:30Z",
+  "boot_id": "aa6ff32c-261c-49ed-872a-5a8e3448df53",
+  "uptime": "129.99 127.68",
+  "cmdline": "mitigations=auto,no_guest_host,no_guest_guest console=ttyS0 quiet reboot=k panic=1 nomodule random.trust_cpu=1 swiotlb=noforce psi=1 nvproxy.enable=1 page_reporting.page_reporting_order=11 deferred_init=lazy ipv6.disable=1 ext4.order_tree_blocks=1 rcupdate.rcu_cpu_stall_cputime=1 sched_leap_ms=250 dhash_entries=131072 ihash_entries=65536 rdinit=/process_api -- --firecracker-init --addr 0.0.0.0:2024 --max-ws-buffer-size 32768 --block-local-connections --log-vsock-port 5002 --control-vsock-port 5001 --listen-vsock-port 2024 --tcp-readiness-only",
+  "sentry_meminfo": "<ERR:[Errno 2] No such file or directory: '/proc/sentry-meminfo'>",
+  "threads_pid1": [
+    {
+      "tid": 1,
+      "comm": "process_api",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "207",
+      "nonvoluntary_ctxt_switches": "46"
+    },
+    {
+      "tid": 301,
+      "comm": "vsock-console",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "114",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 302,
+      "comm": "forker",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "15",
+      "nonvoluntary_ctxt_switches": "4"
+    },
+    {
+      "tid": 303,
+      "comm": "spawner",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "24",
+      "nonvoluntary_ctxt_switches": "3"
+    },
+    {
+      "tid": 304,
+      "comm": "stop-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "4",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 305,
+      "comm": "stop-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 306,
+      "comm": "stop-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 307,
+      "comm": "stop-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 308,
+      "comm": "leftovers",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 309,
+      "comm": "pipe-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "16",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 310,
+      "comm": "pipe-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "16",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 311,
+      "comm": "pipe-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "15",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 312,
+      "comm": "pipe-step",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "15",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 313,
+      "comm": "drop-idle",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 314,
+      "comm": "freeze-watch",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 315,
+      "comm": "hwrng-discard",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "3",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 316,
+      "comm": "pipe-fetcher",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "9",
+      "nonvoluntary_ctxt_switches": "9"
+    },
+    {
+      "tid": 317,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "8",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 318,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 319,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 320,
+      "comm": "pipe-porter",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "8",
+      "nonvoluntary_ctxt_switches": "2"
+    },
+    {
+      "tid": 321,
+      "comm": "thaw-guard",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 322,
+      "comm": "caller-watch",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 323,
+      "comm": "guest-stats",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 324,
+      "comm": "control-spawner",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 326,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 327,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 328,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 329,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 330,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 331,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 332,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 333,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 334,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 336,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 337,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 338,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 339,
+      "comm": "pipe-closer",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 341,
+      "comm": "tokio-rt-worker",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "374",
+      "nonvoluntary_ctxt_switches": "126"
+    },
+    {
+      "tid": 343,
+      "comm": "root-flush",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 345,
+      "comm": "metadata-write",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "34",
+      "nonvoluntary_ctxt_switches": "1"
+    },
+    {
+      "tid": 346,
+      "comm": "idle-reclaim",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "26",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 348,
+      "comm": "sbx-telemetry-s",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "1",
+      "nonvoluntary_ctxt_switches": "2"
+    },
+    {
+      "tid": 350,
+      "comm": "rclone-log",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "4",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 372,
+      "comm": "file-read",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "13",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 373,
+      "comm": "spawn-watch",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "12",
+      "nonvoluntary_ctxt_switches": "0"
+    },
+    {
+      "tid": 377,
+      "comm": "fresh-page",
+      "State": "S (sleeping)",
+      "voluntary_ctxt_switches": "23",
+      "nonvoluntary_ctxt_switches": "1"
+    }
+  ],
+  "syscalls": {
+    "ptrace": {
+      "rc": 0,
+      "errno": 0,
+      "exit_code": 0,
+      "nr": 101,
+      "errname": "n/a"
+    },
+    "syslog": {
+      "rc": 0,
+      "errno": 0,
+      "exit_code": 0,
+      "nr": 103,
+      "errname": "n/a"
+    },
+    "pivot_root": {
+      "rc": -1,
+      "errno": 14,
+      "exit_code": 0,
+      "nr": 155,
+      "errname": "EFAULT"
+    },
+    "mount": {
+      "rc": -1,
+      "errno": 14,
+      "exit_code": 0,
+      "nr": 165,
+      "errname": "EFAULT"
+    },
+    "unshare": {
+      "rc": 0,
+      "errno": 0,
+      "exit_code": 0,
+      "nr": 272,
+      "errname": "n/a"
+    },
+    "perf_event_open": {
+      "rc": -1,
+      "errno": 14,
+      "exit_code": 0,
+      "nr": 298,
+      "errname": "EFAULT"
+    },
+    "setns": {
+      "rc": -1,
+      "errno": 22,
+      "exit_code": 0,
+      "nr": 308,
+      "errname": "EINVAL"
+    },
+    "seccomp": {
+      "rc": 0,
+      "errno": 0,
+      "killed_by_signal": 9,
+      "nr": 317,
+      "errname": "n/a"
+    },
+    "memfd_create": {
+      "rc": -1,
+      "errno": 14,
+      "exit_code": 0,
+      "nr": 319,
+      "errname": "EFAULT"
+    },
+    "bpf": {
+      "rc": -1,
+      "errno": 1,
+      "exit_code": 0,
+      "nr": 321,
+      "errname": "EPERM"
+    },
+    "userfaultfd": {
+      "rc": 3,
+      "errno": 0,
+      "exit_code": 0,
+      "nr": 323,
+      "errname": "n/a"
+    },
+    "pkey_alloc": {
+      "rc": 1,
+      "errno": 0,
+      "exit_code": 0,
+      "nr": 330,
+      "errname": "n/a"
+    },
+    "io_uring_setup": {
+      "rc": -1,
+      "errno": 14,
+      "exit_code": 0,
+      "nr": 425,
+      "errname": "EFAULT"
+    },
+    "pidfd_open": {
+      "rc": -1,
+      "errno": 22,
+      "exit_code": 0,
+      "nr": 434,
+      "errname": "EINVAL"
+    },
+    "clone3": {
+      "rc": -1,
+      "errno": 22,
+      "exit_code": 0,
+      "nr": 435,
+      "errname": "EINVAL"
+    },
+    "landlock_create_ruleset": {
+      "rc": -1,
+      "errno": 14,
+      "exit_code": 0,
+      "nr": 444,
+      "errname": "EFAULT"
+    }
+  },
+  "net_connect_ex": {
+    "1.1.1.1:443": {
+      "errno": 0,
+      "errname": "OK"
+    },
+    "8.8.8.8:53": {
+      "errno": 111,
+      "errname": "ECONNREFUSED"
+    },
+    "169.254.1.1:80": {
+      "errno": 0,
+      "errname": "OK"
+    },
+    "127.0.0.1:22": {
+      "errno": 111,
+      "errname": "ECONNREFUSED"
+    },
+    "127.0.0.1:8888": {
+      "errno": 111,
+      "errname": "ECONNREFUSED"
+    }
+  },
+  "cpu_scaling_fork": {
+    "t_1core_sec": 0.158,
+    "t_8fork_sec": 1.2479,
+    "effective_cores": 1.013
+  }
+}

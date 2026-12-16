@@ -1,0 +1,12 @@
+Run on 2026-12-14, boot_id aa6ff32c-261c-49ed-872a-5a8e3448df53 (Firecracker-style guest per PID 1 cmdline; see 03 output).
+Originals untouched; outputs in results_asis/ (unmodified scripts) and results_adapted/ (adapted copies).
+
+Unmodified, rc=0: 01, 04, 05, 06, combined-nested-chain
+02 unmodified: rc=1, ModuleNotFoundError: No module named 'sandbox_interface'
+03 unmodified: rc=137 (SIGKILL), 0 bytes stdout, 0 bytes stderr (timeout was 60s)
+
+Adaptations (copies named *.env_adapted.py):
+02: imports of google.protobuf / sandbox_interface wrapped in try/except; AST audit skipped when /usr/bin/entry is absent;
+    added pid1_native() (readlink/stat/magic of /proc/1/exe, /proc/1/cmdline).
+03: each syscall probe runs in its own forked child with the original arguments (0,0,0,0,0); termination status recorded.
+    Evidence: seccomp(317) child returned rc=0 then was killed by signal 9.
